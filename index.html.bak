@@ -74,7 +74,7 @@
                           <li><strong>Departamento dos Tranportes</strong></li>
                           <li>Permit de Mercadoria (Regular)</li>
                         </ul>
-                        AOT-148-MC
+                        AOK-398-MC
                         <ul class="list-unstyled text-right">
                         </ul>
                         <ul class="list-unstyled text-right">
@@ -84,7 +84,7 @@
                               Safety</strong></li>
                           <li><strong>Department of Transport</strong></li>
                           <li>Permit of Mercadoria (Regular)</li>
-                          <li>AOT-148-MC<span style="font-family: Poppins,sans-serif;"></span><span
+                          <li>AOK-398-MC<span style="font-family: Poppins,sans-serif;"></span><span
                               style="color: rgb(73, 80, 87); font-family: Poppins, sans-serif; font-size: 13.4px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;"></span></li>
                         </ul>
                       </div>
@@ -95,7 +95,7 @@
                       <div class="invoice-details mt25">
                         <div class="well">
                           <ul class="list-unstyled mb0">
-                            <li><strong>Código / Code</strong> #206139</li>
+                            <li><strong>Código / Code</strong> #20612</li>
                             <li><strong>Data da Requisição / Requisition Date</strong>
                               29/05/2026</li>
                           </ul>
@@ -107,16 +107,18 @@
                           <ul>
                             <ul>
                               <li><!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>  <o:RelyOnVML/>  <o:AllowPNG/> </o:OfficeDocumentSettings></xml><![endif]-->TRANSSAN,
-                                LDA</li>
+ <o:OfficeDocumentSettings>  <o:RelyOnVML/>  <o:AllowPNG/> </o:OfficeDocumentSettings></xml><![endif]-->KHUMOCAP
+                                TRANSPORT, LDA</li>
                             </ul>
                           </ul>
                           <li><strong>Requisitada Por / Requested By</strong></li>
                           <ul>
-                            <li>TRANSSAN, LDA</li>
+                            <ul>
+                              <li>KHUMOCAP TRANSPORT, LDA</li>
+                            </ul>
                           </ul>
-                          <li><strong>NUIT:</strong> <span style="color: rgb(73, 80, 87); font-family: Poppins, sans-serif; font-size: 13.4px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">400
-                              665 428<br>
+                          <li><strong>NUIT:</strong> <span style="color: rgb(73, 80, 87); font-family: Poppins, sans-serif; font-size: 13.4px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">401
+                              242 724<br>
                             </span></li>
                         </ul>
                       </div>
@@ -149,11 +151,11 @@
                               <tr>
                                 <th colspan="2" class="text-right">Matricula /
                                   Registration Car</th>
-                                <th class="text-center" style="text-align: justify;">AOT-148-MC</th>
+                                <th class="text-center" style="text-align: justify;">AOK-398-MC</th>
                               </tr>
                               <tr>
                                 <th colspan="2" class="text-right">Marca / Brand</th>
-                                <th class="text-center"><span style="color: #212529;">SINOTRUK</span></th>
+                                <th class="text-center"><span style="color: #212529;">SCANIA</span></th>
                               </tr>
                               <tr>
                                 <th colspan="2" class="text-right">Tipo de
